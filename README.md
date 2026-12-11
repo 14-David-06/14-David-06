@@ -165,9 +165,6 @@ const david = {
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=14-David-06&timeZone=America/Bogota&theme=github_dark&title_color=00ff9c&text_color=c9d1d9&bg_color=0d1117&border_color=00d4ff&icon_color=00d4ff&chart_color=00ff9c&animation=load" width="49%" alt="Productive time" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=14-David-06&theme=github_dark&title_color=00ff9c&text_color=c9d1d9&bg_color=0d1117&border_color=00d4ff&icon_color=00d4ff&chart_color=00ff9c&animation=load" width="49%" alt="Most commit language" />
 </p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=14-David-06&theme=dark&background=0D1117&border=00D4FF&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C&currStreakNum=FFFFFF&sideNums=00D4FF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D&locale=es&date_format=j%20M%5B%20Y%5D" alt="GitHub streak" />
-</p>
 
 <!-- ═══════════════════════════  SNAKE  ═══════════════════════════ -->
 <p align="center">
