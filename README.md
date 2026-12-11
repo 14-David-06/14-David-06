@@ -10,9 +10,8 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=14-David-06&label=PROFILE+VIEWS&color=00d4ff&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/badge/Head_of_Tech-Sirius_Regenerative_Solutions-00ff9c?style=for-the-badge&labelColor=0d1117" alt="Sirius Regenerative Solutions" />
-  <img src="https://img.shields.io/badge/📍-Colombia-00d4ff?style=for-the-badge&labelColor=0d1117" alt="Colombia" />
+  <img src="https://img.shields.io/badge/Head_of_Technology-Sirius_Regenerative_Solutions-00ff9c?style=for-the-badge&labelColor=062f3d" alt="Head of Technology · Sirius Regenerative Solutions" />
+  <img src="https://img.shields.io/badge/Colombia-062f3d?style=for-the-badge&logo=googlemaps&logoColor=00d4ff" alt="Colombia" />
 </p>
 
 <p align="center">
@@ -173,6 +172,15 @@ const david = {
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/14-David-06/14-David-06/output/github-snake.svg" />
     <img alt="Snake comiéndose mis contribuciones" src="https://raw.githubusercontent.com/14-David-06/14-David-06/output/github-snake-dark.svg" width="100%" />
   </picture>
+</p>
+
+<!-- ═══════════════════════════  CONTACT  ═══════════════════════════ -->
+## 📫 Contacto · Contact
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/hermes-david-hernandez-garcia-a04135218">
+    <img src="https://img.shields.io/badge/LinkedIn-David_Hern%C3%A1ndez-00d4ff?style=for-the-badge&logo=linkedin&logoColor=00d4ff&labelColor=062f3d" alt="LinkedIn — David Hernández" />
+  </a>
 </p>
 
 <!-- ═══════════════════════════  FOOTER  ═══════════════════════════ -->
